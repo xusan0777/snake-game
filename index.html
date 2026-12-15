@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iloncha - Snake O'yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="header">
+            <h1>🐍 Iloncha</h1>
+            <p class="subtitle">Klassik Snake o'yini</p>
+        </header>
+
+        <div class="score-panel">
+            <div class="score-box">
+                <span class="score-label">Ball</span>
+                <span class="score-value" id="currentScore">0</span>
+            </div>
+            <div class="score-box record">
+                <span class="score-label">Rekord</span>
+                <span class="score-value" id="highScore">0</span>
+            </div>
+            <div class="score-box">
+                <span class="score-label">Daraja</span>
+                <span class="score-value" id="levelDisplay">1</span>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <div class="overlay" id="overlay">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">Iloncha O'yini</h2>
+                    <p id="overlayText">Boshlash uchun "Boshlash" tugmasini bosing</p>
+                    <button class="btn" id="startBtn">Boshlash</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <p>Boshqarish: <strong>↑ ↓ ← →</strong> yoki <strong>W A S D</strong></p>
+            <p class="hint">Pauza: <strong>Bo'shliq (Space)</strong> | Qayta boshlash: <strong>R</strong></p>
+        </div>
+
+        <div class="button-group">
+            <button class="btn secondary" id="pauseBtn">Pauza</button>
+            <button class="btn danger" id="resetBtn">Qayta boshlash</button>
+        </div>
+
+        <div class="records-panel">
+            <h3>🏆 Eng yaxshi natijalar</h3>
+            <ol class="records-list" id="recordsList">
+                <li class="empty">Hali natijalar yo'q</li>
+            </ol>
+            <button class="btn small" id="clearRecordsBtn">Rekordlarni tozalash</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
